@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "takos-tasks",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": ["productivity", "tasks", "calendar", "icalendar", "mcp"],
+  "suggestedName": "takos-tasks",
+  "name": {
+    "ja": "Takos Tasks",
+    "en": "Takos Tasks"
+  },
+  "description": {
+    "ja": "プロジェクト管理・SQLite FTS5 全文検索・期限＆予定ビュー・RFC 5545 .ics カレンダー出力・Streamable-HTTP MCP を備えた Pure-Edge タスク＆スケジュール管理アプリです。",
+    "en": "A pure-edge task manager and lightweight schedule tracker with projects, SQLite FTS5 search, RFC 5545 .ics calendar export, and a Streamable-HTTP MCP server."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "public/icon.svg"
+}
